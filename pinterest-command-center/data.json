@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T05:42:30+00:00",
+  "updated_at": "2026-12-26T18:00:29+00:00",
   "site": "What's For Eats — Pinterest Command Center",
   "timezone": "America/Detroit",
   "visibility": "PUBLIC_SITE_METADATA_ONLY",
@@ -2741,13 +2741,46 @@
   ],
   "runs": [
     {
-      "id": 51904465127,
+      "id": 51986400454,
       "name": "What's For Eats — Pinterest Command Center data sync",
       "event": "schedule",
       "status": "in_progress",
       "conclusion": null,
+      "created_at": "2026-12-26T18:00:01Z",
+      "updated_at": "2026-12-26T18:00:21Z",
+      "url": "https://github.com/fatboylove5885/Rescue_Kit_Home/actions/runs/51986400454",
+      "attempt": 1
+    },
+    {
+      "id": 51973557199,
+      "name": "Pinterest RSS Safety Quarantine",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-26T16:13:20Z",
+      "updated_at": "2026-12-26T16:13:34Z",
+      "url": "https://github.com/fatboylove5885/Rescue_Kit_Home/actions/runs/51973557199",
+      "attempt": 1
+    },
+    {
+      "id": 51929720609,
+      "name": "Pinterest RSS Safety Quarantine",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-26T09:42:03Z",
+      "updated_at": "2026-12-26T09:42:23Z",
+      "url": "https://github.com/fatboylove5885/Rescue_Kit_Home/actions/runs/51929720609",
+      "attempt": 1
+    },
+    {
+      "id": 51904465127,
+      "name": "What's For Eats — Pinterest Command Center data sync",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-26T05:42:19Z",
-      "updated_at": "2026-12-26T05:42:26Z",
+      "updated_at": "2026-12-26T05:42:35Z",
       "url": "https://github.com/fatboylove5885/Rescue_Kit_Home/actions/runs/51904465127",
       "attempt": 1
     },
@@ -3310,39 +3343,6 @@
       "created_at": "2026-12-19T21:59:07Z",
       "updated_at": "2026-12-19T21:59:18Z",
       "url": "https://github.com/fatboylove5885/Rescue_Kit_Home/actions/runs/50544958571",
-      "attempt": 1
-    },
-    {
-      "id": 50540217890,
-      "name": "What's For Eats — Pinterest Command Center data sync",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-19T21:11:11Z",
-      "updated_at": "2026-12-19T21:11:28Z",
-      "url": "https://github.com/fatboylove5885/Rescue_Kit_Home/actions/runs/50540217890",
-      "attempt": 1
-    },
-    {
-      "id": 50522159166,
-      "name": "Pinterest RSS Safety Quarantine",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-19T18:14:07Z",
-      "updated_at": "2026-12-19T18:14:20Z",
-      "url": "https://github.com/fatboylove5885/Rescue_Kit_Home/actions/runs/50522159166",
-      "attempt": 1
-    },
-    {
-      "id": 50518530513,
-      "name": "What's For Eats — research-gated original Pinterest publisher",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-12-19T17:39:15Z",
-      "updated_at": "2026-12-19T17:39:35Z",
-      "url": "https://github.com/fatboylove5885/Rescue_Kit_Home/actions/runs/50518530513",
       "attempt": 1
     }
   ],
